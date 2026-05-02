@@ -1,0 +1,250 @@
+{
+  "trust": {
+    "name": "স্বপ্নতরী",
+    "nameEn": "Swapnotori",
+    "tagline": "মানবতার সেবায়, স্বপ্নতরী পাশে দাঁড়ায়",
+    "description": "আমরা একটি অরাজনৈতিক ও অলাভজনক স্বেচ্ছাসেবী সংগঠন, যার লক্ষ্য হলো সমাজের অবহেলিত ও সুবিধাবঞ্চিত মানুষের মুখে হাসি ফোটানো।",
+    "logo": "https://i.ibb.co.com/zhbXjyhs/logosaapno.jpg",
+    "founded": "2018",
+    "registered": "Official Website",
+    "location": "Dhaka, Bangladesh",
+    "email": "info@alorpath.org.bd",
+    "phone": "+880 1700-000000",
+    "facebook": "https://facebook.com/alorpath",
+    "totalBeneficiaries": "200+",
+    "totalProjects": "20+",
+    "totalVolunteers": "40+"
+  },
+
+  "stats": [
+    { "label": "Families Helped", "value": "200+", "icon": "home" },
+    { "label": "Students Supported", "value": "50+", "icon": "book" },
+    { "label": "Orphans Cared", "value": "12+", "icon": "heart" },
+    { "label": "Districts Covered", "value": "1", "icon": "map" }
+  ],
+
+  "whatWeDo": [
+    {
+      "title": "Education Support",
+      "description": "We provide school supplies, scholarships, and tutoring to underprivileged children to ensure no child drops out due to poverty.",
+      "icon": "graduation-cap"
+    },
+    {
+      "title": "Healthcare Camps",
+      "description": "Free medical camps with qualified doctors offering checkups, medicines, and referrals to families who cannot afford hospital care.",
+      "icon": "stethoscope"
+    },
+    {
+      "title": "Food & Relief",
+      "description": "Emergency food packages and blanket distribution during floods, winter, and Ramadan for the most vulnerable families.",
+      "icon": "box"
+    },
+    {
+      "title": "Skills Training",
+      "description": "Vocational training for women and youth in tailoring, mobile repair, and agriculture to create sustainable income.",
+      "icon": "tool"
+    },
+    {
+      "title": "Clean Water",
+      "description": "Installation of tube wells and water purification units in rural areas to ensure access to safe drinking water.",
+      "icon": "droplet"
+    },
+    {
+      "title": "Orphan Care",
+      "description": "Monthly financial support, clothing, and educational assistance for orphaned children in our network.",
+      "icon": "users"
+    }
+  ],
+
+  "howWeGetMoney": [
+    {
+      "source": "Individual Donations",
+      "percentage": 45,
+      "description": "Generous individuals from Bangladesh and abroad donate directly to our campaigns."
+    },
+    {
+      "source": "Crowdfunding Campaigns",
+      "percentage": 30,
+      "description": "Online fundraising drives for specific projects shared on social media."
+    },
+    {
+      "source": "Corporate Sponsors",
+      "percentage": 15,
+      "description": "Local businesses and companies contribute as part of their CSR programs."
+    },
+    {
+      "source": "Zakat & Sadaqah",
+      "percentage": 10,
+      "description": "Religious charitable giving collected during Ramadan and throughout the year."
+    }
+  ],
+
+  "gallery": [
+    {
+      "id": 1,
+      "title": "School Supply Distribution",
+      "location": "Sylhet, 2024",
+      "category": "Education",
+      "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&q=80"
+    },
+    {
+      "id": 2,
+      "title": "Free Medical Camp",
+      "location": "Rajshahi, 2024",
+      "category": "Healthcare",
+      "image": "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&q=80"
+    },
+    {
+      "id": 3,
+      "title": "Winter Blanket Drive",
+      "location": "Dinajpur, 2023",
+      "category": "Relief",
+      "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&q=80"
+    },
+    {
+      "id": 4,
+      "title": "Women Skills Training",
+      "location": "Khulna, 2024",
+      "category": "Training",
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80"
+    },
+    {
+      "id": 5,
+      "title": "Flood Relief Distribution",
+      "location": "Sunamganj, 2024",
+      "category": "Relief",
+      "image": "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=600&q=80"
+    },
+    {
+      "id": 6,
+      "title": "Tube Well Installation",
+      "location": "Barisal, 2023",
+      "category": "Water",
+      "image": "https://images.unsplash.com/photo-1541544537156-7627a7a4aa1c?w=600&q=80"
+    },
+    {
+      "id": 7,
+      "title": "Ramadan Food Package",
+      "location": "Mymensingh, 2024",
+      "category": "Relief",
+      "image": "https://images.unsplash.com/photo-1593113630400-ea4288922497?w=600&q=80"
+    },
+    {
+      "id": 8,
+      "title": "Orphan Eid Celebration",
+      "location": "Dhaka, 2024",
+      "category": "Orphan Care",
+      "image": "https://images.unsplash.com/photo-1491013516836-7db643ee125a?w=600&q=80"
+    }
+  ],
+
+  "expenditure": [
+    {
+      "category": "Education Programs",
+      "percentage": 32,
+      "color": "#16a34a"
+    },
+    {
+      "category": "Healthcare",
+      "percentage": 25,
+      "color": "#22c55e"
+    },
+    {
+      "category": "Food & Relief",
+      "percentage": 22,
+      "color": "#4ade80"
+    },
+    {
+      "category": "Skills Training",
+      "percentage": 12,
+      "color": "#86efac"
+    },
+    {
+      "category": "Admin & Operations",
+      "percentage": 9,
+      "color": "#bbf7d0"
+    }
+  ],
+
+  "transactions": [
+    {
+      "date": "2024-03-15",
+      "description": "Flood relief food packages — Sunamganj",
+      "category": "Food & Relief",
+      "amount": 285000,
+      "beneficiaries": 570
+    },
+    {
+      "date": "2024-02-28",
+      "description": "School supplies for 300 students — Sylhet",
+      "category": "Education",
+      "amount": 152000,
+      "beneficiaries": 300
+    },
+    {
+      "date": "2024-02-10",
+      "description": "Medical camp with 4 doctors — Rajshahi",
+      "category": "Healthcare",
+      "amount": 98000,
+      "beneficiaries": 420
+    },
+    {
+      "date": "2024-01-20",
+      "description": "Winter blanket distribution — Dinajpur",
+      "category": "Relief",
+      "amount": 176000,
+      "beneficiaries": 880
+    },
+    {
+      "date": "2023-12-05",
+      "description": "Tailoring training batch — Khulna",
+      "category": "Skills Training",
+      "amount": 64000,
+      "beneficiaries": 40
+    },
+    {
+      "date": "2023-11-18",
+      "description": "Tube well installation — Barisal (3 units)",
+      "category": "Clean Water",
+      "amount": 120000,
+      "beneficiaries": 600
+    },
+    {
+      "date": "2023-10-02",
+      "description": "Orphan monthly support — October",
+      "category": "Orphan Care",
+      "amount": 48000,
+      "beneficiaries": 80
+    },
+    {
+      "date": "2023-09-12",
+      "description": "School scholarships — Annual disbursement",
+      "category": "Education",
+      "amount": 310000,
+      "beneficiaries": 155
+    }
+  ],
+
+  "team": [
+    {
+      "name": "Md Maruf Hasan",
+      "role": "Founder & Chairman",
+      "bio": "Social entrepreneur with 15 years of community development experience."
+    },
+    {
+      "name": "Fatema Begum",
+      "role": "Executive Director",
+      "bio": "Development professional leading field operations and program design."
+    },
+    {
+      "name": "Shahinur Rahman",
+      "role": "Finance Secretary",
+      "bio": "Chartered accountant ensuring transparent financial management."
+    },
+    {
+      "name": "Nasrin Akter",
+      "role": "Women's Program Lead",
+      "bio": "Championing skills training and livelihood programs for rural women."
+    }
+  ]
+}
