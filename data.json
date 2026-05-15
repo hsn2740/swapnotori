@@ -220,42 +220,43 @@
     }
   ],
 
+
   "team": [
     {
       "name": "Md Maruf Hasan",
       "role": "President",
       "bio": "Marine Electro Technical Officer, Merchant Ship.",
-      "image": "https://i.ibb.co/2sZzj8hhs/maruf.jpg"
+      "image": "https://i.ibb.co.com/yF6bXZ0j/maruf.jpg"
     },
     {
       "name": "Md Sakibul Anam Sazib",
       "role": "Vice President",
       "bio": "Assistent Teacher, Government Primary School.",
-      "image": "https://i.ibb.co/2sZzj8hhs/sakib.jpg"
+      "image": "https://i.ibb.co.com/DHSXrWqY/sojib.jpg"
     },
     {
       "name": "Md Golam Rabbi Sumon",
       "role": "Secretary",
       "bio": "Train Conductor, Bangladesh Railway.",
-      "image": "https://i.ibb.co/2sZzj8hhs/sumon.jpg"
+      "image": "https://i.ibb.co.com/TqBZf9BN/golam-rabbani.jpg"
     },
     {
       "name": "Md Moshiur Rahman",
       "role": "Assistant Secretary",
       "bio": "Freelancer",
-      "image": "https://i.ibb.co/2sZzj8hhs/moshiur.jpg"
+      "image": "https://i.ibb.co.com/WvG0hpqp/Moshiur.jpg"
     },
     {
       "name": "Md. Sumon Hossain",
       "role": "Advisor",
       "bio": "Software Engineer, German Company.",
-      "image": "https://i.ibb.co/2sZzj8hhs/sumonhossain.jpg"
+      "image": "https://i.ibb.co.com/FLHtTGpZ/sumon2.jpg"
     },
     {
       "name": "Md. Hasan Mondol",
       "role": "IT Officer",
       "bio": "Co-Founder,Proxima IT",
-      "image": "https://i.ibb.co/2sZzj8hhs/hasan.jpg"
+      "image": "https://i.ibb.co.com/ycT1HFpq/Hasan-Mondol.png"
     }
   ]
 }
