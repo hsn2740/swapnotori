@@ -5,12 +5,12 @@
     "tagline": "মানবতার সেবায়, স্বপ্নতরী পাশে দাঁড়ায়",
     "description": "আমরা একটি অরাজনৈতিক ও অলাভজনক স্বেচ্ছাসেবী সংগঠন, যার লক্ষ্য হলো সমাজের অবহেলিত ও সুবিধাবঞ্চিত মানুষের মুখে হাসি ফোটানো।",
     "logo": "https://i.ibb.co.com/zhbXjyhs/logosaapno.jpg",
-    "founded": "2018",
+    "founded": "2020",
     "registered": "Official Website",
-    "location": "Dhaka, Bangladesh",
-    "email": "info@alorpath.org.bd",
-    "phone": "+880 1700-000000",
-    "facebook": "https://facebook.com/alorpath",
+    "location": "Merirhat,Palashbari,Gaibandha,Bangladesh",
+    "email": "help.swapnotori@gmail.com",
+    "phone": "+880 1796024922",
+    "facebook": "https://www.facebook.com/swapnootori",
     "totalBeneficiaries": "200+",
     "totalProjects": "20+",
     "totalVolunteers": "40+"
@@ -26,27 +26,27 @@
   "whatWeDo": [
     {
       "title": "Education Support",
-      "description": "We provide school supplies, scholarships, and tutoring to underprivileged children to ensure no child drops out due to poverty.",
+      "description": "Scholarships, school supplies, and tuition assistance for underprivileged children to ensure they can attend school and pursue their dreams.",
       "icon": "graduation-cap"
     },
     {
-      "title": "Healthcare Camps",
-      "description": "Free medical camps with qualified doctors offering checkups, medicines, and referrals to families who cannot afford hospital care.",
+      "title": "Healthcare",
+      "description": "Helping the poor with free medical camps, medicine distribution, and health awareness programs to improve community health outcomes.",
       "icon": "stethoscope"
     },
     {
       "title": "Food & Relief",
-      "description": "Emergency food packages and blanket distribution during floods, winter, and Ramadan for the most vulnerable families.",
+      "description": "Emergency food packages, winter clothing, and disaster relief support for families affected by floods, cyclones, and other crises.",
       "icon": "box"
     },
     {
       "title": "Skills Training",
-      "description": "Vocational training for women and youth in tailoring, mobile repair, and agriculture to create sustainable income.",
+      "description": "Unemployed youth and women receive vocational training in tailoring, handicrafts, and computer skills to enhance their employability and income generation opportunities.",
       "icon": "tool"
     },
     {
-      "title": "Clean Water",
-      "description": "Installation of tube wells and water purification units in rural areas to ensure access to safe drinking water.",
+      "title": "Social Welfare",
+      "description": "We make sure that the most vulnerable, including the elderly and disabled, receive regular support through home visits, financial aid, and community engagement activities.",
       "icon": "droplet"
     },
     {
@@ -58,24 +58,19 @@
 
   "howWeGetMoney": [
     {
-      "source": "Individual Donations",
-      "percentage": 45,
-      "description": "Generous individuals from Bangladesh and abroad donate directly to our campaigns."
+      "source": "Member Donations",
+      "percentage": 60,
+      "description": "Regular contributions from our dedicated members who believe in our mission and support our initiatives."
     },
     {
-      "source": "Crowdfunding Campaigns",
+      "source": "Supporter Fundraising",
       "percentage": 30,
-      "description": "Online fundraising drives for specific projects shared on social media."
+      "description": "People who think our work is good and want to help us."
     },
     {
-      "source": "Corporate Sponsors",
-      "percentage": 15,
-      "description": "Local businesses and companies contribute as part of their CSR programs."
-    },
-    {
-      "source": "Zakat & Sadaqah",
+      "source": "Other Donations",
       "percentage": 10,
-      "description": "Religious charitable giving collected during Ramadan and throughout the year."
+      "description": "Occasional contributions from well-wishers, corporate sponsors, and community events that support our cause."
     }
   ],
 
@@ -140,28 +135,28 @@
 
   "expenditure": [
     {
-      "category": "Education Programs",
-      "percentage": 32,
+      "category": "Food & Relief",
+      "percentage": 46,
       "color": "#16a34a"
     },
     {
-      "category": "Healthcare",
+      "category": "Education",
       "percentage": 25,
       "color": "#22c55e"
     },
     {
-      "category": "Food & Relief",
-      "percentage": 22,
+      "category": "Healthcare",
+      "percentage": 15,
       "color": "#4ade80"
     },
     {
-      "category": "Skills Training",
-      "percentage": 12,
+      "category": "Orphan Care",
+      "percentage": 10,
       "color": "#86efac"
     },
     {
-      "category": "Admin & Operations",
-      "percentage": 9,
+      "category": "Tree Planting",
+      "percentage": 4,
       "color": "#bbf7d0"
     }
   ],
@@ -228,23 +223,39 @@
   "team": [
     {
       "name": "Md Maruf Hasan",
-      "role": "Founder & Chairman",
-      "bio": "Social entrepreneur with 15 years of community development experience."
+      "role": "President",
+      "bio": "Marine Electro Technical Officer, Merchant Ship.",
+      "image": "https://i.ibb.co/2sZzj8hhs/maruf.jpg"
     },
     {
-      "name": "Fatema Begum",
-      "role": "Executive Director",
-      "bio": "Development professional leading field operations and program design."
+      "name": "Md Sakibul Anam Sazib",
+      "role": "Vice President",
+      "bio": "Assistent Teacher, Government Primary School.",
+      "image": "https://i.ibb.co/2sZzj8hhs/sakib.jpg"
     },
     {
-      "name": "Shahinur Rahman",
-      "role": "Finance Secretary",
-      "bio": "Chartered accountant ensuring transparent financial management."
+      "name": "Md Golam Rabbi Sumon",
+      "role": "Secretary",
+      "bio": "Train Conductor, Bangladesh Railway.",
+      "image": "https://i.ibb.co/2sZzj8hhs/sumon.jpg"
     },
     {
-      "name": "Nasrin Akter",
-      "role": "Women's Program Lead",
-      "bio": "Championing skills training and livelihood programs for rural women."
+      "name": "Md Moshiur Rahman",
+      "role": "Assistant Secretary",
+      "bio": "Freelancer",
+      "image": "https://i.ibb.co/2sZzj8hhs/moshiur.jpg"
+    },
+    {
+      "name": "Md. Sumon Hossain",
+      "role": "Advisor",
+      "bio": "Software Engineer, German Company.",
+      "image": "https://i.ibb.co/2sZzj8hhs/sumonhossain.jpg"
+    },
+    {
+      "name": "Md. Hasan Mondol",
+      "role": "IT Officer",
+      "bio": "Co-Founder,Proxima IT",
+      "image": "https://i.ibb.co/2sZzj8hhs/hasan.jpg"
     }
   ]
 }
