@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swapnotori: Photo Gallery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            green: {
+              50:  '#f0fdf4',
+              100: '#dcfce7',
+              200: '#bbf7d0',
+              300: '#86efac',
+              400: '#4ade80',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#15803d',
+              800: '#166534',
+              900: '#14532d',
+            }
+          },
+          fontFamily: {
+            display: ['Playfair Display', 'serif'],
+            body: ['DM Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * { font-family: 'DM Sans', sans-serif; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+    html { scroll-behavior: smooth; }
+
+    /* Gallery Visual Polish */
+    .gallery-card { position: relative; overflow: hidden; border-radius: 1rem; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer; }
+    .gallery-img { transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); }
+    .gallery-card:hover .gallery-img { transform: scale(1.08); }
+    .gallery-overlay { opacity: 0; transition: opacity 0.4s ease, transform 0.4s ease; transform: translateY(10px); }
+    .gallery-card:hover .gallery-overlay { opacity: 1; transform: translateY(0); }
+
+    /* Mobile menu */
+    #mobile-menu { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+    #mobile-menu.open { max-height: 400px; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased min-h-screen flex flex-col justify-between">
+
+<!-- ========== NAVBAR (Fixed Color: White Background, Black Text) ========== -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur border-b border-gray-100 py-3 px-4 md:px-8 shadow-sm">
+  <div class="max-w-6xl mx-auto flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2">
+      <div class="w-10 h-10 bg-green-600 rounded-lg flex items-center justify-center shadow overflow-hidden">
+        <img src="https://i.ibb.co.com/zhbXjyhs/logosaapno.jpg" alt="Swapnotori Logo" class="w-10 h-10 object-contain">
+      </div>
+      <div>
+        <div id="nav-name-en" class="text-gray-900 font-display font-bold text-base leading-tight">Swapnotori</div>
+        <div id="nav-tagline" class="text-green-600 text-[10px] font-body leading-none hidden md:block">মানবতার সেবায় স্বপ্নতরী</div>
+      </div>
+    </a>
+    
+    <div id="navText" class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-800">
+      <a href="index.html" class="hover:text-green-600 transition-colors">Home</a>
+      <a href="#gallery" class="text-green-600 transition-colors font-semibold">Gallery</a>
+      <a href="index.html#contact" class="bg-green-600 text-white px-5 py-2 rounded-full hover:bg-green-700 transition-colors">Contact Us</a>
+    </div>
+    
+    <button id="menu-btn" class="md:hidden text-gray-800 p-1">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  
+  <div id="mobile-menu" class="md:hidden bg-white border-t border-gray-100 mt-2">
+    <div class="flex flex-col p-4 gap-3 text-sm font-medium">
+      <a href="index.html" class="hover:text-green-600 py-1 border-b border-gray-100">Home</a>
+      <a href="#gallery" class="text-green-600 py-1 border-b border-gray-100">Gallery</a>
+      <a href="index.html#contact" class="bg-green-600 text-white px-5 py-2 rounded-full text-center">Contact Us</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== GALLERY SECTION ========== -->
+<main class="pt-28 pb-20 flex-grow" id="gallery">
+  <div class="max-w-6xl mx-auto px-4 md:px-8">
+    
+    <div class="text-center mb-10">
+      <span class="text-green-600 text-xs font-semibold uppercase tracking-widest bg-green-50 px-3 py-1.5 rounded-full">Our Work In Action</span>
+      <h1 class="text-3xl md:text-5xl font-display font-bold text-gray-900 mt-3">Photo Gallery</h1>
+      <div class="w-16 h-1 bg-green-500 mx-auto mt-4 rounded-full"></div>
+    </div>
+
+    <!-- Beautiful Filter Tabs -->
+    <div id="gallery-filters" class="flex flex-wrap justify-center gap-2 mb-12">
+      <!-- Filter buttons injected via JS -->
+    </div>
+
+    <!-- Responsive Enhanced Grid Container -->
+    <div id="gallery-grid" class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+      <!-- Cards auto generated dynamic via layout arrays -->
+    </div>
+    
+  </div>
+</main>
+
+<!-- ========== LIGHTBOX POPUP MODAL ========== -->
+<div id="lightbox-modal" class="fixed inset-0 z-[100] bg-black/90 hidden items-center justify-center p-4 backdrop-blur-sm opacity-0 transition-opacity duration-300">
+  <!-- Close Button -->
+  <button id="lightbox-close" class="absolute top-6 right-6 text-white/70 hover:text-white p-2 transition-colors bg-white/10 rounded-full hover:bg-white/20">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+  </button>
+  
+  <!-- Modal Content Box -->
+  <div class="bg-white rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl transform scale-95 transition-transform duration-300 flex flex-col max-h-[90vh]">
+    <!-- Full-size Image Container -->
+    <div class="flex-grow bg-black flex items-center justify-center overflow-hidden">
+      <img id="lightbox-img" src="" alt="" class="w-full h-full object-contain max-h-[60vh] md:max-h-[65vh]">
+    </div>
+    
+    <!-- Info Section (Below Image) -->
+    <div class="p-6 bg-white border-t border-gray-100">
+      <span id="lightbox-category" class="inline-block bg-green-100 text-green-700 font-bold text-[11px] uppercase tracking-wider px-3 py-1 rounded-full mb-2"></span>
+      <h3 id="lightbox-title" class="text-gray-900 font-display font-bold text-xl md:text-2xl leading-snug"></h3>
+      <div class="flex items-center gap-1.5 text-gray-500 text-sm mt-2 font-medium">
+        <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25s-7.5-4.108-7.5-11.25a7.5 7.5 0 1115 0z"/></svg>
+        <span id="lightbox-location"></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== FOOTER ========== -->
+<footer class="bg-green-900 text-white py-12">
+  <div class="max-w-6xl mx-auto px-4 md:px-8">
+    <div class="grid md:grid-cols-3 gap-8 mb-8">
+      <div>
+        <h4 class="font-display font-bold text-xl mb-2 text-white">Swapnotori</h4>
+        <p class="text-green-300 text-sm mb-4">মানবতার সেবায়, স্বপ্নতরী পাশে দাঁড়ায়</p>
+        <p class="text-green-400/80 text-xs leading-relaxed">A registered non-profit trust dedicated to bringing lasting smiles and impactful development projects across underserved communities.</p>
+      </div>
+      <div>
+        <h5 class="font-semibold text-green-300 mb-3 text-sm uppercase tracking-wide">Quick Links</h5>
+        <ul class="space-y-2 text-sm text-green-400">
+          <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+          <li><a href="index.html#gallery" class="hover:text-white transition-colors">Gallery Feed</a></li>
+          <li><a href="index.html#transparency" class="hover:text-white transition-colors">Financial Transparency</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-semibold text-green-300 mb-3 text-sm uppercase tracking-wide">Follow Us</h5>
+        <a href="#" class="inline-flex items-center gap-2 text-green-400 hover:text-white transition-colors text-sm">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.88v2.27h3.32l-.53 3.5h-2.79V24C19.62 23.1 24 18.1 24 12.07z"/></svg>
+          Facebook Page
+        </a>
+      </div>
+    </div>
+    <div class="border-t border-green-800 pt-6 text-center text-green-500 text-xs">
+      © 2026 Swapnotori. All rights reserved. | Registered Non-Profit Trust in Bangladesh.
+    </div>
+  </div>
+</footer>
+
+<script>
+// Mobile Responsive Toggle
+const menuBtn = document.getElementById('menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+
+// Placeholder Dataset
+const fallbackGallery = [
+  { image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1200", title: "Education Materials Distribution", category: "Education", location: "Dhaka" },
+  { image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=1200", title: "Winter Clothing Distribution", category: "Relief", location: "Rangpur" },
+  { image: "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?w=1200", title: "Free Health Checkup Camp", category: "Healthcare", location: "Sylhet" },
+  { image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1200", title: "Clean Tube-well Setup", category: "Clean Water", location: "Khulna" },
+  { image: "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=1200", title: "Primary School Renovation", category: "Education", location: "Rajshahi" },
+  { image: "https://images.unsplash.com/photo-1593113598332-cd288d649433?w=1200", title: "Flood Food Package Support", category: "Relief", location: "Feni" }
+];
+
+async function initGallery() {
+  let galleryItems = fallbackGallery;
+
+  try {
+    const res = await fetch('data.json');
+    if(res.ok) {
+      const data = await res.json();
+      if(data.gallery && data.gallery.length > 0) galleryItems = data.gallery;
+    }
+  } catch(e) {
+    console.warn("Loading fallback data because 'data.json' wasn't detected locally.");
+  }
+
+  const categories = ['All', ...new Set(galleryItems.map(g => g.category))];
+  const filtersEl = document.getElementById('gallery-filters');
+  const grid = document.getElementById('gallery-grid');
+
+  // Lightbox Elements
+  const modal = document.getElementById('lightbox-modal');
+  const modalImg = document.getElementById('lightbox-img');
+  const modalTitle = document.getElementById('lightbox-title');
+  const modalCat = document.getElementById('lightbox-category');
+  const modalLoc = document.getElementById('lightbox-location');
+  const modalClose = document.getElementById('lightbox-close');
+
+  function render(filter) {
+    const targets = filter === 'All' ? galleryItems : galleryItems.filter(g => g.category === filter);
+    
+    grid.innerHTML = targets.map((g, index) => `
+      <div class="gallery-card group shadow-md hover:shadow-xl bg-white border border-gray-100" style="aspect-ratio: 4/3" data-index="${index}">
+        <img src="${g.image}" alt="${g.title}" class="gallery-img w-full h-full object-cover" loading="lazy" />
+        <div class="gallery-overlay absolute inset-0 bg-gradient-to-t from-green-950 via-green-900/80 to-transparent flex flex-col justify-end p-5">
+          <span class="inline-block bg-green-500 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full mb-2 w-max shadow-sm">
+            ${g.category}
+          </span>
+          <h3 class="text-white font-display font-bold text-base md:text-lg leading-snug">${g.title}</h3>
+          <div class="flex items-center gap-1 text-green-300 text-xs mt-1">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25s-7.5-4.108-7.5-11.25a7.5 7.5 0 1115 0z"/></svg>
+            ${g.location}
+          </div>
+        </div>
+      </div>
+    `).join('');
+
+    // Attach click events to freshly rendered cards
+    document.querySelectorAll('.gallery-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const itemIdx = card.getAttribute('data-index');
+        const item = targets[itemIdx];
+        openLightbox(item);
+      });
+    });
+  }
+
+  // Open Lightbox Function
+  function openLightbox(item) {
+    modalImg.src = item.image;
+    modalImg.alt = item.title;
+    modalTitle.textContent = item.title;
+    modalCat.textContent = item.category;
+    modalLoc.textContent = item.location;
+
+    // Show with fade & scale animation
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+    setTimeout(() => {
+      modal.classList.remove('opacity-0');
+      modal.firstElementChild.classList.remove('scale-95');
+    }, 10);
+    document.body.style.overflow = 'hidden'; // Stop background scrolling
+  }
+
+  // Close Lightbox Function
+  function closeLightbox() {
+    modal.classList.add('opacity-0');
+    modal.firstElementChild.classList.add('scale-95');
+    setTimeout(() => {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }, 300);
+    document.body.style.overflow = ''; // Re-enable background scrolling
+  }
+
+  // Lightbox Close Events
+  modalClose.addEventListener('click', closeLightbox);
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) closeLightbox();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeLightbox();
+  });
+
+  // Generate tab controls
+  filtersEl.innerHTML = '';
+  categories.forEach((cat, idx) => {
+    const btn = document.createElement('button');
+    btn.textContent = cat;
+    
+    const activeClasses = "bg-green-600 text-white border-green-600 shadow-sm shadow-green-600/20";
+    const inactiveClasses = "bg-white text-gray-600 border-gray-200 hover:bg-gray-50 hover:text-green-600";
+    
+    btn.className = `px-5 py-2 rounded-full text-xs md:text-sm font-semibold transition-all border ${idx === 0 ? activeClasses : inactiveClasses}`;
+    
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#gallery-filters button').forEach(b => {
+        b.className = `px-5 py-2 rounded-full text-xs md:text-sm font-semibold transition-all border ${inactiveClasses}`;
+      });
+      btn.className = `px-5 py-2 rounded-full text-xs md:text-sm font-semibold transition-all border ${activeClasses}`;
+      render(cat);
+    });
+    
+    filtersEl.appendChild(btn);
+  });
+
+  render('All');
+}
+
+document.addEventListener('DOMContentLoaded', initGallery);
+</script>
+
+</body>
+</html>

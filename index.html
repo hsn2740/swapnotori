@@ -136,7 +136,7 @@
       <a href="#about" class="hover:text-green-600 transition-colors">About</a>
       <a href="#what-we-do" class="hover:text-green-600 transition-colors">Our Work</a>
       <a href="#funding" class="hover:text-green-600 transition-colors">Funding</a>
-      <a href="#gallery" class="hover:text-green-600 transition-colors">Gallery</a>
+      <a href="gallery.html" class="hover:text-green-600 transition-colors">Gallery</a>
       <a href="#transparency" class="hover:text-green-600 transition-colors">Transparency</a>
       <a href="#contact" class="bg-green-600 text-white px-5 py-2 rounded-full hover:bg-green-700 transition-colors">Contact Us</a>
     </div>
@@ -149,7 +149,7 @@
       <a href="#about" class="hover:text-green-600 py-1 border-b border-gray-100">About</a>
       <a href="#what-we-do" class="hover:text-green-600 py-1 border-b border-gray-100">Our Work</a>
       <a href="#funding" class="hover:text-green-600 py-1 border-b border-gray-100">Funding</a>
-      <a href="#gallery" class="hover:text-green-600 py-1 border-b border-gray-100">Gallery</a>
+      <a href="gallery.html" class="hover:text-green-600 py-1 border-b border-gray-100">Gallery</a>
       <a href="#transparency" class="hover:text-green-600 py-1 border-b border-gray-100">Transparency</a>
       <a href="#contact" class="bg-green-600 text-white px-5 py-2 rounded-full text-center">Contact Us</a>
     </div>
@@ -542,7 +542,11 @@ async function init() {
   function renderGallery(filter) {
     const grid = document.getElementById('gallery-grid');
     const items = filter === 'All' ? gallery : gallery.filter(g => g.category === filter);
-    grid.innerHTML = items.map(g => `
+    
+    // Grabs the last 5 photos and reverses them so the newest is first
+    const latestItems = items.slice(-8).reverse();
+
+    grid.innerHTML = latestItems.map(g => `
       <div class="gallery-card rounded-2xl overflow-hidden shadow-sm cursor-pointer bg-gray-100 relative" style="aspect-ratio:4/3">
         <img src="${g.image}" alt="${g.title}" class="gallery-img w-full h-full object-cover" loading="lazy" />
         <div class="gallery-overlay absolute inset-0 bg-green-900/75 flex flex-col justify-end p-4">
@@ -553,18 +557,6 @@ async function init() {
       </div>`).join('');
   }
 
-  categories.forEach(cat => {
-    const btn = document.createElement('button');
-    btn.textContent = cat;
-    btn.className = `px-4 py-1.5 rounded-full text-sm font-medium transition-all border ${cat === 'All' ? 'bg-green-600 text-white border-green-600' : 'bg-white text-gray-600 border-gray-200 hover:border-green-400'}`;
-    btn.onclick = () => {
-      activeFilter = cat;
-      filtersEl.querySelectorAll('button').forEach(b => b.className = 'px-4 py-1.5 rounded-full text-sm font-medium transition-all border bg-white text-gray-600 border-gray-200 hover:border-green-400');
-      btn.className = 'px-4 py-1.5 rounded-full text-sm font-medium transition-all border bg-green-600 text-white border-green-600';
-      renderGallery(cat);
-    };
-    filtersEl.appendChild(btn);
-  });
   renderGallery('All');
 
   // --- Donut Chart ---

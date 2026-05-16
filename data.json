@@ -74,64 +74,160 @@
     }
   ],
 
+
   "gallery": [
     {
       "id": 1,
-      "title": "School Supply Distribution",
-      "location": "Sylhet, 2024",
-      "category": "Education",
-      "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&q=80"
+      "title": "Food distribution during the COVID-19 pandemic",
+      "location": "Palashbari,2020",
+      "category": "Food & Relief",
+      "image": "https://i.ibb.co.com/hx2GWxqr/swap1.jpg"
     },
     {
       "id": 2,
-      "title": "Free Medical Camp",
-      "location": "Rajshahi, 2024",
-      "category": "Healthcare",
-      "image": "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&q=80"
+      "title": "Food distribution during the COVID-19 pandemic",
+      "location": "Palashbari, 2020",
+      "category": "Food & Relief",
+      "image": "https://i.ibb.co.com/tMPV2xbZ/swap2.jpg"
     },
     {
       "id": 3,
-      "title": "Winter Blanket Drive",
-      "location": "Dinajpur, 2023",
-      "category": "Relief",
-      "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&q=80"
+      "title": "Our First Food Distribution Event",
+      "location": "Palashbari, 2020",
+      "category": "Food & Relief",
+      "image": "https://i.ibb.co.com/1tgMtZ6p/swap3.jpg"
     },
     {
       "id": 4,
-      "title": "Women Skills Training",
-      "location": "Khulna, 2024",
-      "category": "Training",
-      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80"
+      "title": "Tree Planting Initiative",
+      "location": "Merirhat, 2021",
+      "category": "Tree Planting",
+      "image": "https://i.ibb.co.com/XxSZMTRR/swap-tree-1.jpg"
     },
     {
       "id": 5,
-      "title": "Flood Relief Distribution",
-      "location": "Sunamganj, 2024",
-      "category": "Relief",
-      "image": "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=600&q=80"
+      "title": "Tree Planting Initiative",
+      "location": "Merirhat, 2021",
+      "category": "Tree Planting",
+      "image": "https://i.ibb.co.com/xtktNmb5/swap-tree-2.jpg"
     },
     {
       "id": 6,
-      "title": "Tube Well Installation",
-      "location": "Barisal, 2023",
-      "category": "Water",
-      "image": "https://images.unsplash.com/photo-1541544537156-7627a7a4aa1c?w=600&q=80"
+      "title": "Tree Planting Initiative",
+      "location": "Merirhat, 2021",
+      "category": "Tree Planting",
+      "image": "https://i.ibb.co.com/Tx7pVf6t/swap-tree-3.jpg"
     },
     {
       "id": 7,
-      "title": "Ramadan Food Package",
-      "location": "Mymensingh, 2024",
-      "category": "Relief",
-      "image": "https://images.unsplash.com/photo-1593113630400-ea4288922497?w=600&q=80"
+      "title": "Treatment of foot ulcers due to diabetes",
+      "location": "Merirhat,2022",
+      "category": "Healthcare",
+      "image": "https://i.ibb.co.com/VcRxw8n8/diabaties-swap.jpg"
     },
     {
       "id": 8,
-      "title": "Orphan Eid Celebration",
-      "location": "Dhaka, 2024",
-      "category": "Orphan Care",
-      "image": "https://images.unsplash.com/photo-1491013516836-7db643ee125a?w=600&q=80"
+      "title": "Treatment of foot ulcers due to diabetes",
+      "location": "Merirhat,2022",
+      "category": "Healthcare",
+      "image": "https://i.ibb.co.com/PZLPc5Ld/dieabaties-swap-2.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Food in Ramadan Poor People",
+      "location": "Merirhat, 2023",
+      "category": "Food & Relief",
+      "image": " https://i.ibb.co.com/yF4rRNhg/food-relife-2024-2.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Food in Ramadan at Madrasah",
+      "location": "Merirhat, 2023",
+      "category": "Food & Relief",
+      "image": "https://i.ibb.co.com/Jjq6x46b/food-relife-2023.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Education Support for Sick and Poor Children",
+      "location": "Kalagachi,2024",
+      "category": "Education",
+      "image": "https://i.ibb.co.com/3YCkhfwc/poor-sick-swap-3.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Daily Goods Support for a Sick and Poor Family",
+      "location": "Kalagachi,2024",
+      "category": "Food & Relief",
+      "image": "https://i.ibb.co.com/F4xqkHLS/poor-sick-swap-2.jpg"
+    },
+    {
+      "id": 13,
+      "title": "The Family and Our members who are helping them",
+      "location": "Kalagachi,2024",
+      "category": "Food & Relief",
+      "image": "https://i.ibb.co.com/5XTqyPWt/poor-sick-swap-1.jpg"
+    },
+    {
+      "id": 14,
+      "title": "Winter Clothes for Very Poor Woman",
+      "location": "Hossenpur,2023",
+      "category": "Clothing",
+      "image": "https://i.ibb.co.com/9mPBVVfh/winter-cloth-swap.jpg"
+    },
+    {
+      "id": 15,
+      "title": "Winter Clothes for Very Poor Woman",
+      "location": "Hossenpur,2023",
+      "category": "Clothing",
+      "image": "https://i.ibb.co.com/m7PYQYK/winter-cloth-wap.jpg"
+    },
+    {
+      "id": 16,
+      "title": "Panjabi for Children in Eid",
+      "location": "Hossenpur,2024",
+      "category": "Clothing",
+      "image": "https://i.ibb.co.com/9HKvpMYC/panjabi-for-eid.jpg"
+    },
+    {
+      "id": 17,
+      "title": "Financial donation for the treatment of the injured van driver",
+      "location": "Hossenpur,2024",
+      "category": "Healthcare",
+      "image": "https://i.ibb.co.com/0RNpCNzc/Ashoto-van-chalok.jpg"
+    },
+    {
+      "id": 18,
+      "title": "Financial donation for the treatment of the injured van driver",
+      "location": "Hossenpur,2024",
+      "category": "Healthcare",
+      "image": "https://i.ibb.co.com/N22tjjHb/Ahoto-van-calok.jpg"
+    },
+    {
+      "id": 19,
+      "title": "Blood Group Test for Students",
+      "location": "Hossenpur,2025",
+      "category": "Blood Donation",
+      "image": "https://i.ibb.co.com/DHpV0kss/blood-group-test-2.jpg"
+    },
+    {
+      "id": 20,
+      "title": "Blood Group Test for Students",
+      "location": "Hossenpur,2025",
+      "category": "Blood Donation",
+      "image": "https://i.ibb.co.com/W4FNcZ7h/blood-group-test-3.jpg"
+    },
+    {
+      "id": 21,
+      "title": "Blood Group Test for Students",
+      "location": "Hossenpur,2025",
+      "category": "Blood Donation",
+      "image": "https://i.ibb.co.com/S4wqkwGF/blood-group-test-1.jpg"
     }
+
   ],
+
+
+
 
   "expenditure": [
     {
@@ -164,59 +260,17 @@
   "transactions": [
     {
       "date": "2024-03-15",
-      "description": "Flood relief food packages — Sunamganj",
+      "description": "Data Not added yet",
       "category": "Food & Relief",
-      "amount": 285000,
-      "beneficiaries": 570
+      "amount": 200,
+      "beneficiaries": 200
     },
     {
       "date": "2024-02-28",
-      "description": "School supplies for 300 students — Sylhet",
+      "description": "Data Not added yet",
       "category": "Education",
-      "amount": 152000,
-      "beneficiaries": 300
-    },
-    {
-      "date": "2024-02-10",
-      "description": "Medical camp with 4 doctors — Rajshahi",
-      "category": "Healthcare",
-      "amount": 98000,
-      "beneficiaries": 420
-    },
-    {
-      "date": "2024-01-20",
-      "description": "Winter blanket distribution — Dinajpur",
-      "category": "Relief",
-      "amount": 176000,
-      "beneficiaries": 880
-    },
-    {
-      "date": "2023-12-05",
-      "description": "Tailoring training batch — Khulna",
-      "category": "Skills Training",
-      "amount": 64000,
-      "beneficiaries": 40
-    },
-    {
-      "date": "2023-11-18",
-      "description": "Tube well installation — Barisal (3 units)",
-      "category": "Clean Water",
-      "amount": 120000,
-      "beneficiaries": 600
-    },
-    {
-      "date": "2023-10-02",
-      "description": "Orphan monthly support — October",
-      "category": "Orphan Care",
-      "amount": 48000,
-      "beneficiaries": 80
-    },
-    {
-      "date": "2023-09-12",
-      "description": "School scholarships — Annual disbursement",
-      "category": "Education",
-      "amount": 310000,
-      "beneficiaries": 155
+      "amount": 200,
+      "beneficiaries": 200
     }
   ],
 
